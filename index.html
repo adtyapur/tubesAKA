@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Selisih Max dan Min</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        input, button {
+            margin: 8px 0;
+            padding: 8px;
+            width: 100%;
+        }
+        .hasil {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Aplikasi Selisih Nilai Maksimum dan Minimum</h2>
+
+<label>Masukkan deret angka (pisahkan dengan koma):</label>
+<input type="text" id="inputArray" placeholder="Contoh: 3,5,1,9,2">
+
+<button onclick="hitungIteratif()">Hitung Iteratif</button>
+<button onclick="hitungRekursif()">Hitung Rekursif</button>
+
+<div class="hasil" id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
