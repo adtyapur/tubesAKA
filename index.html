@@ -2,34 +2,36 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>Selisih Max dan Min</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-        }
-        input, button {
-            margin: 8px 0;
-            padding: 8px;
-            width: 100%;
-        }
-        .hasil {
-            margin-top: 15px;
-            font-weight: bold;
-        }
-    </style>
+    <title>Analisis Kompleksitas Algoritma</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h2>Aplikasi Selisih Nilai Maksimum dan Minimum</h2>
+<div class="container">
+    <h1>Analisis Kompleksitas Algoritma</h1>
+    <p class="subtitle">
+        Selisih Nilai Maksimum dan Minimum (Iteratif vs Rekursif)
+    </p>
 
-<label>Masukkan deret angka (pisahkan dengan koma):</label>
-<input type="text" id="inputArray" placeholder="Contoh: 3,5,1,9,2">
+    <div class="card">
+        <label for="inputData">Masukkan deret angka (pisahkan dengan koma):</label>
+        <textarea id="inputData" placeholder="Contoh: 1,2,3,4,5"></textarea>
 
-<button onclick="hitungIteratif()">Hitung Iteratif</button>
-<button onclick="hitungRekursif()">Hitung Rekursif</button>
+        <div class="button-group">
+            <button class="btn iteratif" onclick="hitungIteratif()">Hitung Iteratif</button>
+            <button class="btn rekursif" onclick="hitungRekursif()">Hitung Rekursif</button>
+        </div>
+    </div>
 
-<div class="hasil" id="output"></div>
+    <div class="result">
+        <h3>Hasil Perhitungan</h3>
+        <p id="output">Belum ada perhitungan.</p>
+    </div>
+
+    <footer>
+        <p>Tugas Besar Analisis Kompleksitas Algoritma</p>
+    </footer>
+</div>
 
 <script src="script.js"></script>
 </body>
